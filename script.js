@@ -6,60 +6,75 @@ const skillCategories = [
   {
     icon: "fa-solid fa-code",
     name: "Languages",
-    tags: ["Java", "Python", "JavaScript", "C", "HTML", "CSS"],
+    tags: ["Java", "Python", "JavaScript", "C"],
   },
   {
     icon: "fa-solid fa-server",
     name: "Backend",
-    tags: ["Spring Boot", "REST API Development", "Microservices", "WebSocket", "Apache Kafka"],
+    tags: ["Spring Boot", "Flask", "REST APIs", "WebSockets"],
   },
   {
     icon: "fa-solid fa-database",
-    name: "Databases",
-    tags: ["PostgreSQL", "MySQL", "H2 Database"],
+    name: "Data & Messaging",
+    tags: ["PostgreSQL", "MySQL", "H2", "Redis", "Celery", "Apache Kafka (fundamentals)"],
   },
   {
     icon: "fa-solid fa-robot",
-    name: "AI / APIs",
-    tags: ["OpenAI API", "Google Vertex AI (Gemini)", "Stability AI", "Spring AI"],
+    name: "AI Integration",
+    tags: ["Spring AI", "OpenAI API", "Google Vertex AI (Gemini)", "Stability AI"],
   },
   {
     icon: "fa-solid fa-wrench",
-    name: "Tools & Concepts",
-    tags: ["Git", "Linux", "Postman", "Maven", "Data Structures", "OOP", "System Design Basics", "Asynchronous Processing", "Event-Driven Architecture"],
+    name: "Testing & Tools",
+    tags: ["API Testing", "Test Case Design", "Postman", "Git", "Maven", "Linux"],
   },
 ];
 
 const experience = [
   {
-    role: "Software Engineering Virtual Internship",
+    role: "Software Validation Engineer Intern",
+    company: "Qyupe Software Private Limited (eazyPetition)",
+    via: "Remote",
+    date: "Apr 2026 – Nov 2026",
+    bullets: [
+      "Designed and executed test cases for eazyPetition APIs and backend features, checking responses, data handling, and application behavior against requirements.",
+      "Validated production features end to end using real user scenarios and traced backend workflows to identify inconsistencies.",
+    ],
+  },
+  {
+    role: "Software Engineering Job Simulation",
     company: "JPMorgan Chase & Co.",
-    via: "Forage Program",
+    via: "Forage",
     date: "Jan 2025 – Feb 2025",
     bullets: [
-      "Completed backend engineering tasks simulating real-world workflows using Java and Spring Boot.",
-      "Built RESTful APIs and worked with relational databases to handle application data.",
-      "Explored concepts of event-driven architecture and message streaming using Apache Kafka.",
-      "Practiced writing modular backend components and improving application reliability.",
+      "Built REST APIs with Java and Spring Boot, worked with relational data, and explored event-driven messaging with Apache Kafka.",
     ],
   },
 ];
 
 const projects = [
   {
+    icon: "🧠",
+    featured: true,
+    name: "AlphaMind — AI Research and Automated Trading Platform",
+    desc: "Built AutoTradeBot workflows for paper trading and live Zerodha orders using user-selected strategies. A five-stage AI pipeline runs technical, fundamental, news, and sentiment analyses in parallel, then reviews trade risk before issuing a recommendation. Celery and Redis handle research jobs, and PostgreSQL stores reports and decision rationales.",
+    tech: ["Python", "Flask", "OpenAI API", "Google Gemini", "Screener.in", "yfinance", "Zerodha Kite Connect", "Celery", "Redis", "PostgreSQL"],
+    github: "https://github.com/lakshaykathuria/AlphaMind",
+  },
+  {
     icon: "📈",
     featured: true,
     name: "TradeIntel AI — Algorithmic Trading Platform",
-    desc: "A backend platform for analysing stock market data and generating trading signals. Implemented trading strategies including RSI, MACD, Moving Average crossover, Bollinger Bands, and Support/Resistance. Integrated broker APIs and WebSockets to receive real-time market data streams, and built a backtesting module to evaluate strategies using historical OHLCV data.",
-    tech: ["Java", "Spring Boot", "Apache Kafka", "PostgreSQL", "WebSocket"],
+    desc: "Integrated broker APIs and WebSocket feeds to stream market data and generate signals using RSI, MACD, and moving average crossovers. Built a backtesting module to evaluate strategies against historical price and volume data.",
+    tech: ["Java", "Spring Boot", "Apache Kafka", "PostgreSQL", "WebSockets"],
     github: "https://github.com/lakshaykathuria/tradeintel_ai",
   },
   {
     icon: "🤖",
     featured: true,
     name: "AI Assistant — Multimodal AI Application",
-    desc: "A backend service integrating large language models and image generation APIs. Implemented WebSocket-based communication enabling real-time chat interaction. Added conversation memory to maintain context across multiple user messages. Supports text generation via Gemini and image generation via Stability AI.",
-    tech: ["Spring Boot", "Spring AI", "Vertex AI", "Stability AI", "WebSocket"],
+    desc: "Integrated Gemini and Stability AI into a Spring Boot service for conversational responses and image generation. Built real-time WebSocket chat and added conversation memory to preserve context across messages.",
+    tech: ["Java", "Spring Boot", "Spring AI", "Vertex AI", "Stability AI", "WebSockets"],
     github: "https://github.com/lakshaykathuria/AI_Assistant",
   },
   {
